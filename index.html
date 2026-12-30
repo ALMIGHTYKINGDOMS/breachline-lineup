@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Breachline — Operators and Maps Preview</title>
+  <meta name="description" content="The real Breachline operators and maps, as they are in the current development build. 10 operators, 5 tactical maps, live gadget rules, and map states. Not playtested yet.">
+  <meta name="theme-color" content="#091114">
+  <link rel="icon" type="image/png" href="/assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="./" aria-label="Breachline lineup preview">
+        <img src="/assets/icon.png" width="32" height="32" alt="">
+        <span>BREACHLINE</span>
+        <em>LINEUP</em>
+      </a>
+      <nav aria-label="Page">
+        <a href="#operators">Operators</a>
+        <a href="#maps">Maps</a>
+        <a href="#in-game">In the game</a>
+        <a href="#status">Status</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker"><span class="slash" aria-hidden="true"></span>Dev preview · 2026-12-30 · Not playtested yet</p>
+        <h1>The lineup, <span>as it is in the game.</span></h1>
+        <p class="lead">Posters are on hold. This page shows the real operators and maps in the current Windows build. The data comes from the game code, not from concept art. Look it over and tell me what you do not like.</p>
+        <ul class="stats" aria-label="Build facts">
+          <li><b>10</b><span>operators</span></li>
+          <li><b>5</b><span>maps with site plans</span></li>
+          <li><b>4</b><span>maps open in the menu</span></li>
+          <li><b>65/65</b><span>tests pass</span></li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn" href="#operators">See the operators</a>
+          <a class="btn ghost" href="#maps">See the maps</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="operators">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker">01 / Operators</p>
+          <h2>Ten operators. One gadget each.</h2>
+          <p class="lead">Five Attackers and five Defenders. You play an Attacker. In the title menu, the <b>Operator</b> row picks Kestrel, Cinder, Latch, Verity, or Mako. Press <kbd>T</kbd> in a round to use your gadget. Charges refill every round. Defender bots use their gadgets each round. AI Attacker teammates use theirs near a site.</p>
+        </header>
+
+        <div class="filters" role="group" aria-label="Filter operators by side">
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All 10</button>
+          <button class="filter" type="button" data-filter="attack" aria-pressed="false">Attack · 5</button>
+          <button class="filter" type="button" data-filter="defense" aria-pressed="false">Defense · 5</button>
+        </div>
+
+        <div class="op-grid">
+          <article class="op attack" data-side="attack">
+            <header class="op-head">
+              <div class="mono" aria-hidden="true">K</div>
+              <div>
+                <p class="meta"><span class="tag attack">ATTACK</span><span>A·01</span><span>MEDIUM ARMOR · 110 HP</span></p>
+                <h3>Kestrel</h3>
+                <p class="role">Hard breach / support</p>
+              </div>
+            </header>
+            <p class="gadget"><span>Kestrel Charges</span><b>×2</b></p>
+            <p class="build"><strong>In the build:</strong> Places a charge with a 2 s fuse near your aim point, up to 12 m away on walkable ground. Blast: 5.5 m radius, 250 explosive damage to defenders. No charge is used if the spot cannot be placed.</p>
+            <dl class="facts">
+              <div><dt>Tell</dt><dd>Charge beep and red light.</dd></div>
+              <div><dt>Counter</dt><dd>Shoot the charge or move away.</dd></div>
+              <div><dt>Primary</dt><dd>KR76 / M4A1</dd></div>
+            </dl>
+          </article>
+
+          <article class="op attack" data-side="attack">
+            <header class="op-head">
+              <div class="mono" aria-hidden="true">C</div>
+              <div>
+                <p class="meta"><span class="tag attack">ATTACK</span><span>A·02</span><span>LIGHT ARMOR · 125 HP</span></p>
+                <h3>Cinder</h3>
+                <p class="role">Soft breach / entry</p>
+              </div>
+            </header>
+            <p class="gadget"><span>Cinder Shells</span><b>×2</b></p>
+            <p class="build"><strong>In the build:</strong> Fires a breaching shell at your aim point up to 14 m away. 3.2 m blast: 80 damage and a 1.5 s stun to defenders.</p>
+            <dl class="facts">
+              <div><dt>Tell</dt><dd>Shell pop and dust burst.</dd></div>
+              <div><dt>Counter</dt><dd>Off-angle anchors; keep your distance.</dd></div>
+              <div><dt>Primary</dt><dd>MP7 / M870</dd></div>
+            </dl>
+          </article>
+
+          <article class="op attack" data-side="attack">
+            <header class="op-head">
+              <div class="mono" aria-hidden="true">L</div>
+              <div>
+                <p class="meta"><span class="tag attack">ATTACK</span><span>A·03</span><span>LIGHT ARMOR · 125 HP</span></p>
+                <h3>Latch</h3>
+                <p class="role">Vertical / hatch pressure</p>
+              </div>
+            </header>
+            <p class="gadget"><span>Grapple Line</span><b>×1</b></p>
+            <p class="build"><strong>In the build:</strong> Grapples up to 9 m to a walkable point in your aim direction. Needs at least 2.5 m of travel and no wall in the way. The rope stays visible for 2.5 s.</p>
+            <dl class="facts">
+              <div><dt>Tell</dt><dd>Hook clank and rope hiss.</dd></div>
+              <div><dt>Counter</dt><dd>Tripwires and traps at entry points.</dd></div>
+              <div><dt>Primary</dt><dd>MP7 / M4A1</dd></div>
+            </dl>
+          </article>
+
+          <article class="op attack" data-side="attack">
+            <header class="op-head">
+              <div class="mono" aria-hidden="true">V</div>
+              <div>
+                <p class="meta"><span class="tag attack">ATTACK</span><span>A·04</span><span>LIGHT ARMOR · 125 HP</span></p>
+                <h3>Verity</h3>
+                <p class="role">Intel / roam clear</p>
+              </div>
+            </header>
+            <p class="gadget"><span>Pulse Drone</span><b>×1</b></p>
+            <p class="build"><strong>In the build:</strong> Marks every living defender with a floating aqua marker above the head for 3 s. The marker is a plain sphere and walls can hide it. Blocked for defenders inside Relay's jammer.</p>
+            <dl class="facts">
+              <div><dt>Tell</dt><dd>Pulse ring and drone hum.</dd></div>
+              <div><dt>Counter</dt><dd>Relay jammer; stay out of sight.</dd></div>
+              <div><dt>Primary</dt><dd>M4A1 / MP7</dd></div>
+            </dl>
+          </article>
+
+          <article class="op attack" data-side="attack">
+            <header class="op-head">
+              <div class="mono" aria-hidden="true">M</div>
+              <div>
+                <p class="meta"><span class="tag attack">ATTACK</span><span>A·05</span><span>MEDIUM ARMOR · 110 HP</span></p>
+                <h3>Mako</h3>
+                <p class="role">Post-plant / support</p>
+              </div>
+            </header>
+            <p class="gadget"><span>Smoke and Stim</span><b>×2</b></p>
+            <p class="build"><strong>In the build:</strong> If hurt, heals 30 HP (never above max). At full health, a smoke burst at your aim point stuns defenders within 5 m for 1.5 s.</p>
+            <dl class="facts">
+              <div><dt>Tell</dt><dd>Canister hiss and injector click.</dd></div>
+              <div><dt>Counter</dt><dd>Area denial; avoid the smoke.</dd></div>
+              <div><dt>Primary</dt><dd>M4A1 / KR76</dd></div>
+            </dl>
+          </article>
+
+          <article class="op defense" data-side="defense">
+            <header class="op-head">
+              <div class="mono" aria-hidden="true">B</div>
+              <div>
+                <p class="meta"><span class="tag defense">DEFENSE</span><span>D·01</span><span>HEAVY ARMOR · 100 HP</span></p>
+                <h3>Bulwark</h3>
+                <p class="role">Anchor</p>
+              </div>
+            </header>
+            <p class="gadget"><span>Bulwark Plating</span><b>×2</b></p>
+            <p class="build"><strong>In the build:</strong> Starts with 100 body armor and 50 helmet armor. Deploys a ballistic shield box in front of his post. It blocks bullets and bots steer around it.</p>
+            <dl class="facts">
+              <div><dt>Tell</dt><dd>Panel lock clank and shield brace.</dd></div>
+              <div><dt>Counter</dt><dd>Flank or hard breach.</dd></div>
+              <div><dt>Primary</dt><dd>M4A1 / MG55</dd></div>
+            </dl>
+          </article>
+
+          <article class="op defense" data-side="defense">
+            <header class="op-head">
+              <div class="mono" aria-hidden="true">T</div>
+              <div>
+                <p class="meta"><span class="tag defense">DEFENSE</span><span>D·02</span><span>LIGHT ARMOR · 125 HP</span></p>
+                <h3>Tether</h3>
+                <p class="role">Roamer / trap</p>
+              </div>
+            </header>
+            <p class="gadget"><span>Tripwire Alarm</span><b>×1</b></p>
+            <p class="build"><strong>In the build:</strong> Arms a 2.5 m tripwire near his site. The first attacker to cross takes 15 damage and a 1.5 s stun (AI bots), or 15 damage (player). One trigger.</p>
+            <dl class="facts">
+              <div><dt>Tell</dt><dd>Taut wire glint and alarm chirp.</dd></div>
+              <div><dt>Counter</dt><dd>Clear it from range or go around.</dd></div>
+              <div><dt>Primary</dt><dd>MP7 / M870</dd></div>
+            </dl>
+          </article>
+
+          <article class="op defense" data-side="defense">
+            <header class="op-head">
+              <div class="mono" aria-hidden="true">R</div>
+              <div>
+                <p class="meta"><span class="tag defense">DEFENSE</span><span>D·03</span><span>LIGHT ARMOR · 125 HP</span></p>
+                <h3>Relay</h3>
+                <p class="role">Intel / denial</p>
+              </div>
+            </header>
+            <p class="gadget"><span>Relay Array</span><b>×1 + 2 cams</b></p>
+            <p class="build"><strong>In the build:</strong> A 7 m jammer at his post blocks Verity's reveal. Two 6 m camera zones alert defenders with a flash when an attacker enters.</p>
+            <dl class="facts">
+              <div><dt>Tell</dt><dd>Jammer static hum.</dd></div>
+              <div><dt>Counter</dt><dd>Stay outside the jammer; watch the cameras.</dd></div>
+              <div><dt>Primary</dt><dd>M4A1 / SR7</dd></div>
+            </dl>
+          </article>
+
+          <article class="op defense" data-side="defense">
+            <header class="op-head">
+              <div class="mono" aria-hidden="true">K</div>
+              <div>
+                <p class="meta"><span class="tag defense">DEFENSE</span><span>D·04</span><span>MEDIUM ARMOR · 110 HP</span></p>
+                <h3>Kiln</h3>
+                <p class="role">Area denial</p>
+              </div>
+            </header>
+            <p class="gadget"><span>Incendiary Canisters</span><b>×2</b></p>
+            <p class="build"><strong>In the build:</strong> 1.5 s after the defuser is planted, fire covers the bomb (3.4 m) for 6 s. It deals 22 damage per second to the player and Attacker bots inside.</p>
+            <dl class="facts">
+              <div><dt>Tell</dt><dd>Igniter clack and fire roar.</dd></div>
+              <div><dt>Counter</dt><dd>Time the defuse; wait or push through.</dd></div>
+              <div><dt>Primary</dt><dd>MP7 / KR76</dd></div>
+            </dl>
+          </article>
+
+          <article class="op defense" data-side="defense">
+            <header class="op-head">
+              <div class="mono" aria-hidden="true">P</div>
+              <div>
+                <p class="meta"><span class="tag defense">DEFENSE</span><span>D·05</span><span>HEAVY ARMOR · 100 HP</span></p>
+                <h3>Palisade</h3>
+                <p class="role">Fortify / denial</p>
+              </div>
+            </header>
+            <p class="gadget"><span>Palisade Barricades</span><b>×2</b></p>
+            <p class="build"><strong>In the build:</strong> Deploys two barricade boxes (1.5 × 1.15 m) in front of his post. They block bullets and bots steer around them.</p>
+            <dl class="facts">
+              <div><dt>Tell</dt><dd>Brace unfold and clamp ratchet.</dd></div>
+              <div><dt>Counter</dt><dd>Explosive utility or a flank.</dd></div>
+              <div><dt>Primary</dt><dd>M870 / MG55</dd></div>
+            </dl>
+          </article>
+        </div>
+
+        <p class="note">Values are first-pass prototypes, not final balance. Shield and barricade boxes are plain boxes with colliders. Player armor class is not applied yet. Bot HP follows the armor class shown on each card.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="maps">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker">02 / Maps</p>
+          <h2>Five tactical maps. Two sites each.</h2>
+          <p class="lead">Each map has a site A and a site B. Four maps open in the Breachline menu now. One has a site plan but is not in the menu yet. Summit Line, Last Ferry, and Blackout are playable prototypes with sites placed on real NavMesh points. They are not full audited maps.</p>
+        </header>
+
+        <div class="map-grid">
+          <article class="map open">
+            <p class="meta"><span class="map-idx">MAP 01</span><span class="pill open">Open in build</span></p>
+            <h3>Port Authority</h3>
+            <p class="fantasy">Container port customs office and smuggling warehouse.</p>
+            <div class="sites">
+              <span class="site"><i class="dot a" aria-hidden="true"></i>A · Manifest Office</span>
+              <span class="site"><i class="dot b" aria-hidden="true"></i>B · Cold Storage</span>
+            </div>
+            <p class="map-note"><strong>State:</strong> The M1 map. Two validated sites. Opens from the menu. Not playtested yet.</p>
+          </article>
+
+          <article class="map soon">
+            <p class="meta"><span class="map-idx">MAP 02</span><span class="pill soon">Site plan ready · not in menu</span></p>
+            <h3>Breach House</h3>
+            <p class="fantasy">Townhouse converted into a private security den.</p>
+            <div class="sites">
+              <span class="site"><i class="dot a" aria-hidden="true"></i>A · Reception Vault</span>
+              <span class="site"><i class="dot b" aria-hidden="true"></i>B · Boiler Room</span>
+            </div>
+            <p class="map-note"><strong>State:</strong> Sites use the builder room centers. The scene is not in the build settings yet, so it cannot be picked from the title menu.</p>
+          </article>
+
+          <article class="map proto">
+            <p class="meta"><span class="map-idx">MAP 03</span><span class="pill proto">Open prototype</span></p>
+            <h3>Summit Line</h3>
+            <p class="fantasy">Cliff-side tram terminal and rescue dispatch.</p>
+            <div class="sites">
+              <span class="site"><i class="dot a" aria-hidden="true"></i>A · Ticket Hall</span>
+              <span class="site"><i class="dot b" aria-hidden="true"></i>B · Cable Plant</span>
+            </div>
+            <p class="map-note"><strong>State:</strong> Site points come from the baked NavMesh, 42.2 m apart. Opens from the menu as a prototype. Full map audit and playtest are still to come.</p>
+          </article>
+
+          <article class="map proto">
+            <p class="meta"><span class="map-idx">MAP 04</span><span class="pill proto">Open prototype</span></p>
+            <h3>Last Ferry</h3>
+            <p class="fantasy">Overnight passenger ferry carrying a sealed cargo case.</p>
+            <div class="sites">
+              <span class="site"><i class="dot a" aria-hidden="true"></i>A · Car Deck</span>
+              <span class="site"><i class="dot b" aria-hidden="true"></i>B · Bridge Lounge</span>
+            </div>
+            <p class="map-note"><strong>State:</strong> Site points come from the baked NavMesh, 42.2 m apart. Opens from the menu as a prototype. Full map audit and playtest are still to come.</p>
+          </article>
+
+          <article class="map proto">
+            <p class="meta"><span class="map-idx">MAP 05</span><span class="pill proto">Open prototype</span></p>
+            <h3>Blackout</h3>
+            <p class="fantasy">Rain-soaked block with a corner store and a broken overpass.</p>
+            <div class="sites">
+              <span class="site"><i class="dot a" aria-hidden="true"></i>A · Corner Store</span>
+              <span class="site"><i class="dot b" aria-hidden="true"></i>B · Substation</span>
+            </div>
+            <p class="map-note"><strong>State:</strong> Site points come from the baked NavMesh, 41.0 m apart. Opens from the menu as a prototype. Full map audit and playtest are still to come.</p>
+          </article>
+
+          <article class="map none">
+            <p class="meta"><span class="map-idx">BR MAP</span><span class="pill none">Not built</span></p>
+            <h3>Frontier</h3>
+            <p class="fantasy">Large outdoor Battle Royale map with terrain, roads, and spaced compounds.</p>
+            <div class="sites">
+              <span class="site muted">No sites · not in the game</span>
+            </div>
+            <p class="map-note"><strong>State:</strong> Planned only. Battle Royale is not in the build.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="in-game">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker">03 / In the game</p>
+          <h2>How to see this yourself.</h2>
+        </header>
+        <ol class="steps">
+          <li>
+            <span class="num">1</span>
+            <h3>Open the build</h3>
+            <p>Run <code>breach-complex-fps-2.3.4/Build_Breachline/Breachline.exe</code>. The title screen opens on the Breachline tab.</p>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <h3>Pick a map and an operator</h3>
+            <p>Map tiles 1, 3, 4, and 5 are open: Port Authority, Summit Line, Last Ferry, Blackout. The range tile stays locked. The rules list has an <b>Operator</b> row. Cycle Kestrel, Cinder, Latch, Verity, or Mako. The info text shows that operator's gadget and uses.</p>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <h3>Deploy and press T</h3>
+            <p>In the Action or Planted phase, press <kbd>T</kbd> to use your gadget. The line under the phase strip shows <code>OPERATOR // [T] GADGET xN</code>. Top-bar slots, the Tab board, and bot names show operator names such as TETHER, BULWARK, and PALISADE.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section alt" id="status">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker">04 / Status</p>
+          <h2>What is checked. What is not.</h2>
+        </header>
+        <div class="status-grid">
+          <article class="panel ok">
+            <h3>Checked on 2026-12-30</h3>
+            <ul>
+              <li>Unity import: PASS.</li>
+              <li>EditMode tests: 65 passed, 0 failed. These cover the round rules, operator roster, gadget constants, all 5 map site plans, and the operator setting.</li>
+              <li>Full Windows build: PASS. <code>Build_Breachline/Breachline.exe</code> rebuilt at 03:30.</li>
+            </ul>
+          </article>
+          <article class="panel warn">
+            <h3>Not checked yet</h3>
+            <ul>
+              <li>The player has not been launched or playtested.</li>
+              <li>Gadget values, gadget visuals, bot paths around shields, and HUD spacing are unconfirmed in play.</li>
+              <li>Breach House is not in the build settings or the menu.</li>
+              <li>Frontier, full map audits, destruction, fortification UI, economy UI, and 3D operator models are not built.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="note">Posters and cosmetic art are on hold until you review this lineup. The written data sheet is <code>docs/OPERATORS-AND-MAPS.md</code> in the project.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <p><b>BREACHLINE</b> · In development · v0.1.0 dev preview</p>
+      <p><a href="https://breachline-hi2z3a-preview.freebuff.site/">Main site</a> · <a href="https://github.com/ALMIGHTYKINGDOMS/breachline-lineup" rel="noopener">Source on GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
